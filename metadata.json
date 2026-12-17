@@ -1,0 +1,6 @@
+{
+  "name": "สื่อสร้างสรรค์ ม.5 — Classroom",
+  "description": "ระบบห้องเรียนออนไลน์ เช็คชื่อเข้าชุมนุม และส่งใบงานสร้างสรรค์ภาพด้วย AI ชุมนุมสื่อสร้างสรรค์ ม.5 โดยครูเอกอภิสิทธิ์ ดอกศรีจันทร์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
